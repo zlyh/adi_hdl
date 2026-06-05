@@ -30,6 +30,7 @@ Contents
    Documentation guidelines <docs_guidelines>
    Contributing to HDL <contributing>
    Third party forks <third_party>
+   Release Tables <release_tables/index>
 
 #. :ref:`introduction`
 #. :ref:`git_repository`: Our HDL GitHub repository
